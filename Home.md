@@ -28,6 +28,10 @@ Botanoid is a leading provider of AI driven financial technology innovation. Bot
 
 AI-Powered Financial Innovation: Botanoid specializes in building innovative artificial intelligence solutions and FinTech applications. We build AI with a focus on fraud detection, risk analysis, credit decisioning, and financial data analytics. Botanoid’s AI-powered platform for banking and financial institutions uses artificial intelligence to target, assess and manage financial risk using big data analysis. It continuously mines massive volumes of data from social media, corporations’ internal reporting systems, and the dark web to provide banks with real-time intelligence on which businesses or individuals represent significant financial risks to them.
 
+![Picture](https://challengepost-s3-challengepost.netdna-ssl.com/photos/production/software_photos/001/793/956/datas/small.png)
+
+![Picture](https://challengepost-s3-challengepost.netdna-ssl.com/photos/production/software_photos/001/793/958/datas/small.png)
+
 # AI Feature :
 
 1. Laggy : Language translator https://cloud.ibm.com/services/language-translator/crn%3Av1%3Abluemix%3Apublic%3Alanguage-translator%3Aus-south%3Aa%2Fc178698f05985e33fc3805b12513c856%3A8d4aa2f0-5192-4f46-95ac-bd42f65506f4%3A%3A?env_id=ibm:yp:us-south&bss_account=c178698f05985e33fc3805b12513c856
